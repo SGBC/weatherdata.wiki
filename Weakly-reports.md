@@ -4,6 +4,7 @@ Noticed that historic meterological data are in GRIB format. Extracting relevant
 
 # Week 46
 
+Have written a sampling method for sampling MESAN data and a function that saves the LANTMET data in the same format. Started to use Galaxy Climate for handling the GRIB data. Next week we will continue with extracting the GRIB data and decide which LANTMET stations to use and during which time periods.
 
 # Week 47
 
