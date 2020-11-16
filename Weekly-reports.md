@@ -1,6 +1,6 @@
 # Week 45
 
-Noticed that historic meterological data are in GRIB format. Extracting relevant data not trivial. Contacted SMHI for consultation. Thomas suggested a contact which may help with data extraction which he will contact in the beginning of next week. Sampling currently available MESAN-data should start ASAP as an alternative. Next week we focus on sampling of MESAN data and begin to analyze Lantmet data.
+Noticed that historic meterological data are in GRIB format. Extracting relevant data not trivial. Contacted SMHI for consultation. Tomas suggested a contact which may help with data extraction which he will contact in the beginning of next week. Sampling currently available MESAN-data should start ASAP as an alternative. Next week we focus on sampling of MESAN data and begin to analyze Lantmet data.
 
 # Week 46
 
