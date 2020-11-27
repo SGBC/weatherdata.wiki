@@ -10,7 +10,7 @@ Have written a sampling method for sampling MESAN data and a function that saves
 Have written a function in Galaxy Climate for converting GRID to .csv files and functions for loading LantMet data from API to .csv files. Have also written a function for saving the data in .csv files into data frames. Next week we will decide which LANTMET stations to use and collect GRIB data for desired coordinates.
 
 # Week 48
-
+Have contacted SMHI regarding the possibilities to order data from them. Have examined the data from the LantMet stations and noticed that it is sometimes corrected with data from SMHI. We have also discussed how to analyze and compare the data. Next week we will try to find stations that contains a small amount of SMHI data and also write functions that can clean the LantMet data from SMHI data.
 
 # Week 49
 
