@@ -13,4 +13,4 @@ Have written a function in Galaxy Climate for converting GRID to .csv files and 
 Have contacted SMHI regarding the possibilities to order data from them. Have examined the data from the LantMet stations and noticed that it is sometimes corrected with data from SMHI. We have also discussed how to analyze and compare the data. Next week we will try to find stations that contains a small amount of SMHI data and also write functions that can clean the LantMet data from SMHI data.
 
 # Week 49
-
+A set of reference stations have been chosen and corresponding archived SMHI data have been ordered. Some simple visualisation for monthly data have been added. Otherwise, the work have been primarily focused on the report until SMHI provides the necessary data set which hopefully willl be available next week. We will then focus on producing some results and deal with some course specific preparations(Oral training material).
