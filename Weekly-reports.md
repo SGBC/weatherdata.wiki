@@ -14,3 +14,7 @@ Have contacted SMHI regarding the possibilities to order data from them. Have ex
 
 # Week 49
 A set of reference stations have been chosen and corresponding archived SMHI data have been ordered. Some simple visualisation for monthly data have been added. Otherwise, the work have been primarily focused on the report until SMHI provides the necessary data set which hopefully willl be available next week. We will then focus on producing some results and deal with some course specific preparations(Oral training material).
+
+**Tomas** 
+* I need a readme on how to run the Notebooks.
+* Will give Johan access to database.
