@@ -3,18 +3,18 @@ Function collection containing functions expected to be used in several scripts.
 
 ## GRIB2CSV.ipynb
 Fetch archived GRIB-files and extract tabular data. Note: This may take several days if the interval/list of stations is large.
-****Requirements:
+**** Requirements:
 - METCOMP_utils.py
 - Executed on Galaxy climate interactive JupyterLab
 
 ## Demo.ipynb
 Simple demonstration how to read extracted tabular data and fetch historical LANTMET station data. Both these function can be found in METCOMP_utils.py. Simple plot example at the end.
-****Requirements:
+**** Requirements:
 - Executed GRIB2CSV example. (Also specified in Demo.ipynb)
 
 ## ParameterPlots.ipynb
 Some visualisation examples. Correlation plots for LANTMET/MESAN parameters with confidence ellipse for each month. Error distribution histograms/boxplots for each month.
-****Requirements:
+**** Requirements:
 - METCOMP_utils.py
 - Extracted MESAN .csv -files using GRIB2CSV. (Optional time interval)
 
