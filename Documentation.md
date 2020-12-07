@@ -21,5 +21,14 @@ Some visualisation examples. Correlation plots for LANTMET/MESAN parameters with
 - METCOMP_utils.py
 - Extracted MESAN .csv -files using GRIB2CSV. (Optional time interval)
 
+## How to execute the notebooks in Galaxy climate interactive JupyterLab
+- Log in to Galaxy/climate at https://climate.usegalaxy.eu/
+- In the tool search bar, search for "Interactive Climate Notebook"
+- Execute a new notebook
+- In the panel menu choose user/Active InteractiveTools 
+- Choose "Climate Interactive Tool", this should open your new notebook
+- Upload all files from the GitHub repository into the notebook directory 
+- Choose one of the notebooks to run 
+
 
 
