@@ -21,3 +21,6 @@ A set of reference stations have been chosen and corresponding archived SMHI dat
 
 # Week 50
 Have added a wiki page "Documentation" that explains how to execute the notebooks. Have also written code to produce boxplots of the error for all seasons and parameters, diurnal plots of the error for all seasons and parameters, and correlation plots for all parameters. The data from SMHI has been delivered. Two days this week was used to prepare an oral presentation for our oral presentaion training session. Next week we will analyse the data for as many stations as possible. 
+
+# Week 51
+Have created some plots for analysing the data and written on the report. Next week (two days) we will continue analysing data and write on the report. 
