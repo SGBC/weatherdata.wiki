@@ -3,12 +3,16 @@ Function collection containing functions expected to be used in several scripts.
 
 ## Sampling
 **Examine_MESAN_files.py**
+Checks that all stations have the same amount of timestamps, if the logged parameters are the same between corrdinates and if the utf-8 encoding might have failed.
 
 **MESAN_Recording.py**
+Samples the 24h MESAN API for every LantMet stations and saves the fetched information in a .txt -file with a JSON representation of the information. This was scheduled to run twice per day.
 
 **METCOMP_utils.py**
+Collection of useful functionalities across scripts. Usually imported by "from METCOMP_utils import *"
 
 **Test_MESAN_RECORDING.py**
+Checks for timestamps in sampled data. Used to debug MESAN_Recording during development.
 
 ## GRIB
 
@@ -38,6 +42,12 @@ Creates table with Pearson's correlation coefficients for all stations.
 
 **MeanErrorSTDTable.ipynb**
 Creates table with mean and standard deviation of absolute error for each station.
+
+**ScatterPlots.ipynb**
+Grid of station specific scatter plots where each row and column corresponds to a parameter and season (For all stations). A linear model is fitted to the data.
+
+**Save_LANTMET_dataset.ipynb**
+Small code snippet to fascilitate local storage of LANTMET weather data from their API.
 
 **ParameterPlots.ipynb**
 Some visualisation examples. Correlation plots for LANTMET/MESAN parameters with confidence ellipse for each month. Error distribution histograms/boxplots for each month. 
