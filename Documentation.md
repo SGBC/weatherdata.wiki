@@ -37,6 +37,9 @@ Plots diurnal absolute errors for all stations.
 **Analysis_Tools.ipynb**
 General statistical visualizations. 
 
+**Boxplots.ipynb**
+Creates boxplots for all seasons given a station and parameter. 
+
 **CorrelationTable.ipynb**
 Creates table with Pearson's correlation coefficients for all stations. 
 
