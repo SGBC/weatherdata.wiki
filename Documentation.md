@@ -1,3 +1,13 @@
+# Introduction
+This project was done in order to evaluate the feasability of using interpolated weather data in replacement of actual weather observation stations. The data set used consisted of hourly observations and interpolations collected from LantMet and SMHI respectively. The user should have access to the MESAN dataset contained within MESAN_CSV.tar.gz. Otherwise the user may use the GRIB2CSV.ipynb notebook to fetch, and filter GRIB-data. Note that this is very slow.
+
+# Getting started.
+## If you have MESAN_CSV.tar.gz
+
+ - Create a new instance of an interactive climate notebook in Galaxy.
+
+
+
 ## METCOMP_utils.py
 Function collection containing functions expected to be used in several scripts. Needs to be in the same directory as the script/notebook that is executed.
 
