@@ -1,6 +1,15 @@
 # Introduction
 This project was done in order to evaluate the feasability of using interpolated weather data in replacement of actual weather observation stations. The data set used consisted of hourly observations and interpolations collected from LantMet and SMHI respectively. The user should have access to the MESAN data set MESAN_CSV.tar.gz. Otherwise the user may use the GRIB2CSV.ipynb notebook to fetch, and filter GRIB-data. Note that this is very slow.
 
+## How to execute the notebooks in Galaxy climate interactive JupyterLab
+- Log in to Galaxy/climate at https://climate.usegalaxy.eu/
+- In the tool search bar, search for "Interactive Climate Notebook"
+- Execute a new notebook
+- In the panel menu choose user/Active InteractiveTools 
+- Choose "Climate Interactive Tool", this should open your new notebook
+- Upload all files from the GitHub repository into the notebook directory 
+- Choose one of the notebooks to run 
+
 # Getting started.
 ## If you have MESAN_CSV.tar.gz
 
@@ -19,8 +28,8 @@ This project was done in order to evaluate the feasability of using interpolated
  - Fetch and save LantMet data. This can be done by running "save_LANTMET_dataset.ipynb". Should the LantMet API fail to respond, repeat the stations which failed.
  - Now, the datasets should be available and you are ready to upload the notebooks/scripts you want to run.
 
-
-## METCOMP_utils.py
+# Code descriptions
+**METCOMP_utils.py**
 Function collection containing functions expected to be used in several scripts. Needs to be in the same directory as the script/notebook that is executed.
 
 ## Sampling
@@ -84,14 +93,6 @@ Some visualisation examples. Correlation plots for LANTMET/MESAN parameters with
 **correlation.ipynb**
 Creates scatter plot for all parameters and data points. 
 
-## How to execute the notebooks in Galaxy climate interactive JupyterLab
-- Log in to Galaxy/climate at https://climate.usegalaxy.eu/
-- In the tool search bar, search for "Interactive Climate Notebook"
-- Execute a new notebook
-- In the panel menu choose user/Active InteractiveTools 
-- Choose "Climate Interactive Tool", this should open your new notebook
-- Upload all files from the GitHub repository into the notebook directory 
-- Choose one of the notebooks to run 
 
 
 
