@@ -10,6 +10,14 @@ This project was done in order to evaluate the feasability of using interpolated
  - Fetch and save LantMet data. This can be done by running "save_LANTMET_dataset.ipynb". Should the LantMet API fail to respond, repeat the stations which failed.
  - Now, the datasets should be available and you are ready to upload the notebooks/scripts you want to run.
 
+## If you do not have MESAN_CSV.tar.gz
+
+ - Create a new instance of an interactive climate notebook in Galaxy.
+ - Upload the GRIB2CSV.ipynb notebook.
+ - Specify time interval and a list of coordinates. Each coordinate is specified in the following format: [{'id': 'NAME', 'lat': 55.6689, 'lon': 13.1023}]
+ - Upload METCOMP_utils.py. This script holds some I/O functionality used by most scripts.
+ - Fetch and save LantMet data. This can be done by running "save_LANTMET_dataset.ipynb". Should the LantMet API fail to respond, repeat the stations which failed.
+ - Now, the datasets should be available and you are ready to upload the notebooks/scripts you want to run.
 
 
 ## METCOMP_utils.py
