@@ -1,7 +1,6 @@
 # Introduction
 This project was done in order to evaluate the feasability of using interpolated weather data in replacement of actual weather observation stations. The data set used consisted of hourly observations and interpolations collected from LantMet and SMHI respectively. The user should have access to the MESAN data set MESAN_CSV.tar.gz. Otherwise the user may use the GRIB2CSV.ipynb notebook to fetch, and filter GRIB-data. Note that this is very slow.
-The data should be arranged accordingly:
-![](file_structure_example.png)
+The data should be arranged according to the format specified in file_structure_example.png
 
 ## How to execute the notebooks in Galaxy climate interactive JupyterLab
 - Log in to Galaxy/climate at https://climate.usegalaxy.eu/
